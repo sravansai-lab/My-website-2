@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Hello, I'm Sravan!</h1>
+    <h2>Embedded Systems Engineering Student</h2>
+    <p>Exploring Technology, Electronics and Web Development.</p>
+    <a href="#about" class="btn">Discover More</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Diploma student in Embedded Systems Engineering.
+        I am interested in electronics, programming, PCB design
+        and developing innovative technology projects.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>C Programming</div>
+        <div>Electronics</div>
+        <div>PCB Design</div>
+        <div>Multisim</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>AgriNova AI</h3>
+        <p>A smart agriculture platform for farmers.</p>
+    </div>
+
+    <div class="project">
+        <h3>Electronics Projects</h3>
+        <p>Exploring electronic circuits and communication systems.</p>
+    </div>
+
+    <div class="project">
+        <h3>PCB Design</h3>
+        <p>Learning PCB design and fabrication using EasyEDA.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your-email@example.com</p>
+    <p>GitHub: <a href="https://github.com/">My GitHub</a></p>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio | Designed by Me</p>
+</footer>
+
+</body>
+</html>
